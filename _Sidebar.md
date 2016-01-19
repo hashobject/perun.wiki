@@ -1,4 +1,4 @@
-![Perun Logo](https://raw.githubusercontent.com/hashobject/perun/master/resources/logo.png)
+[Home]
 
 ### Guides
 
