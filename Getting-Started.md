@@ -6,18 +6,17 @@ knowledge except for the very basics of programming with Clojure.
 > issue or join the `#perun` channel in the http://clojurians.net
 > Slack group.
 
-#### Step 1: Install Boot
+### Step 1: Install Boot
 
-[Boot][boot] is a tool to help authoring Clojure projects.
-It downloads dependencies and can build your project.
+[Boot][boot] is a tool to help authoring Clojure projects.  It
+downloads dependencies and can build your project. Also [Perun][perun]
+is built on top of Boot.
 
-Installation instructions can be found in Boot's [Readme][boot-install].
-If you already have Boot installed make sure you're using the latest version (`boot -u`).
+Installation instructions can be found in Boot's
+[Readme][boot-install]. If you already have Boot installed make sure
+you're using the latest version (`boot -u`).
 
-[boot]: https://github.com/boot-clj/boot
-[boot-install]: https://github.com/boot-clj/boot#install
-
-#### Step 2: Create a new directory & add a `build.boot` file
+### Step 2: Create a new directory & add a `build.boot` file
 
 > Note: This tutorial will assume a UNIX-like system (i.e. Linux/Mac), if you're using
 > windows you can either look up the respective commands or try using the Explorer for basic tasks.
@@ -51,7 +50,7 @@ BOOT_VERSION=2.5.5
 BOOT_EMIT_TARGET=no
 ```
 
-#### Step 3: The Simplest Thing Possible &trade;
+### Step 3: The Simplest Thing Possible &trade;
 
 Now let's create the simplest website possible: a single page with some text on it.
 
@@ -105,10 +104,10 @@ The part below the `[...]` has been added to the set of available
 tasks by the code we put into our `build.boot` file and are part of
 [Perun][perun], the static site generator we will use in this guide.
 
-> Perun works, similarily to (and on top of) Boot, by tasks operating on
-> a value and producing a new value. By ensuring that the newly
-> produced value looks similarily to the received value you can mix
-> and match tasks as you wish (this is often called composition).
+> Perun works, similarily to — and on top of — Boot. Both provide tasks
+> operating on a value and producing a new value. By ensuring that the
+> newly produced value looks similarily to the received value you can
+> mix and match tasks as you wish (this is often called composition).
 
 Since we've just created a `index.markdown` file, let's try the `markdown` task:
 
@@ -295,7 +294,7 @@ Admittedly it is a very basic website but let's recap what we've done:
 1. Because an HTML file is generated for each Markdown file it's
    trivial to add new pages.
 
-#### Adding more pages and a real server
+### Step 4: Adding more pages and a real server
 
 Let's add an about page by adding the file `content/about.markdown`:
 
@@ -392,7 +391,7 @@ changes. (Because the watch tasks keeps the pipeline running we don't
 need `wait` any longer.) **Give it a try by editing `index.markdown`
 and reloading the browser!**
 
-#### This is it!
+## This is it!
 
 You're at the end of the "Getting Started" tutorial. There are many
 things still to be explored, proceed with whatever interests you most:
@@ -427,6 +426,8 @@ things still to be explored, proceed with whatever interests you most:
 If you have any questions please open an issue or join the `#perun`
 channel in the http://clojurians.net Slack group.
 
+[boot]: https://github.com/boot-clj/boot
+[boot-install]: https://github.com/boot-clj/boot#install
 [terminal-basics-mac]: http://mac.appstorm.net/how-to/utilities-how-to/how-to-use-terminal-the-basics/
 [terminal-basics-linux]: http://community.linuxmint.com/tutorial/view/100
 [terminal-basics-windows]: http://www.cs.princeton.edu/courses/archive/spr05/cos126/cmd-prompt.html
