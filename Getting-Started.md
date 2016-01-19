@@ -421,11 +421,6 @@ things still to be explored, proceed with whatever interests you most:
   you can't show it to any of your friends. To learn more about how to
   deploy your website [[check out the Deployment Guide|Deployment]].
 
-#### Questions?
-
-If you have any questions please open an issue or join the `#perun`
-channel in the http://clojurians.net Slack group.
-
 [boot]: https://github.com/boot-clj/boot
 [boot-install]: https://github.com/boot-clj/boot#install
 [terminal-basics-mac]: http://mac.appstorm.net/how-to/utilities-how-to/how-to-use-terminal-the-basics/
