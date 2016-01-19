@@ -396,30 +396,33 @@ and reloading the browser!**
 You're at the end of the "Getting Started" tutorial. There are many
 things still to be explored, proceed with whatever interests you most:
 
-- Admittedly our site isn't very pretty right now. [CSS][css] can be
-  used to influence the appearance of HTML. It can color texts and
-  backgrounds and do a large number of other things. If you're
-  familiar with CSS you might already know how to add more CSS to the
-  page, if not you can learn all about CSS in the
+- **Make things pretty.** Admittedly our site isn't very pretty right
+  now. [CSS][css] can be used to influence the appearance of HTML. It
+  can color texts and backgrounds and do a large number of other
+  things. If you're familiar with CSS you might already know how to
+  add more CSS to the page, if not you can learn all about CSS in the
   [excellent material created by CSSClasses][cssclasses-guide].
-- Perhaps the content on our new site could also be expanded. Adding
-  lists, images and code snippets is trivial with Markdown. You can learn
-  more about Markdown in [Github's excellent guides][md-guide].
+- **Write more content.** Perhaps the content on our new site could
+  also be expanded. Adding lists, images and code snippets is trivial
+  with Markdown. You can learn more about Markdown in
+  [Github's excellent guides][md-guide].
 - Remembering and typing the long `boot serve ...` command can be
   annoying, learn how you can define your own tasks consisting of
   several sub-tasks in the [Boot Task Guide][task-guide]
-- Everyone can have a [blog][blog], they're a good way to keep friends
-  updated, talk about technical problems and their solutions or write
-  about whatever you want. If you'd like to add a blog to your new
-  site or are just curious how that would work
+- **Make a blog.** Everyone can have a [blog][blog], they're a good
+  way to keep friends updated, talk about technical problems and their
+  solutions or write about whatever you want. If you'd like to add a
+  blog to your new site or are just curious how that would work
   [[check out the Blog Guide|Make a Blog]].
-- Sometimes instead of texts you want to have a page rendering other
-  kinds of data. A list of colleagues and and pictures of their faces
-  for instance. Markdown is not ideal for these use cases. To learn what
-  you can do in these case [[check out the Beyond-Markdown Guide|Beyond Markdown]].
-- You now have a website, great! But it's not on the internet and so
-  you can't show it to any of your friends. To learn more about how to
-  deploy your website [[check out the Deployment Guide|Deployment]].
+- **Add custom content beyond Markdown.** Sometimes instead of texts
+  you want to have a page rendering other kinds of data. A list of
+  colleagues and and pictures of their faces for instance. Markdown is
+  not ideal for these use cases. To learn what you can do in these
+  case [[check out the Beyond-Markdown Guide|Beyond Markdown]].
+- **Deploy your site.** You now have a website, great! But it's not on
+  the internet and so you can't show it to any of your friends. To
+  learn more about how to deploy your website
+  [[check out the Deployment Guide|Deployment]].
 
 [boot]: https://github.com/boot-clj/boot
 [boot-install]: https://github.com/boot-clj/boot#install
