@@ -2,5 +2,7 @@
 
 ### Guides
 
-- [Getting Started][Getting Started]
-- TBD
+- [[Getting Started]]
+- [[Make a Blog]]
+- [[Beyond Markdown]]
+- [[Deployment]]
