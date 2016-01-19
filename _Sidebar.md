@@ -1,5 +1,3 @@
-[Home]
-
 ### Guides
 
 - [[Getting Started]]
