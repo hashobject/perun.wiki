@@ -2,5 +2,5 @@
 
 ### Guides
 
-- Getting Started
+- [Getting Started][Getting Started]
 - TBD
