@@ -1,4 +1,4 @@
-![Perun Logo](https://raw.githubusercontent.com/hashobject/perun/master/resources/logo.png)
+![perun-logo-big](https://cloud.githubusercontent.com/assets/97496/12526336/caca771a-c16c-11e5-8b8f-b6282a874403.png)
 
 Welcome to the Perun wiki! Perun is a simple, composable static site
 generator built on top of and inspired by [Boot][boot].
