@@ -4,7 +4,7 @@ knowledge except for the very basics of programming with Clojure.
 
 > If you have any questions while following this guide please open an
 > issue or join the `#perun` channel in the http://clojurians.net
-> Slack group.
+> Slack group. We are happy to help.
 
 ### Step 1: Install Boot
 
