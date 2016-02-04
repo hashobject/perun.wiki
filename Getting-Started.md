@@ -34,7 +34,7 @@ and use your favorite text editor to add a file `build.boot` as below:
 ```clojure
 (set-env!
  :source-paths #{"src" "content"}
- :dependencies \'[[perun "0.3.0" :scope "test"]])
+ :dependencies '[[perun "0.3.0" :scope "test"]])
 
 (require '[io.perun :refer :all])
 ```
