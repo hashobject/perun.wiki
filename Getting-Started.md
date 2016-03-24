@@ -31,16 +31,17 @@ cd my-website                            # moves you into the directory
 
 and use your favorite text editor to add a file `build.boot` as below:
 
-    
-    (set-env!
-     :source-paths #{"src" "content"}
-     :dependencies '[[perun "0.3.0" :scope "test"]])
+```clojure
+(set-env!
+ :source-paths #{"src" "content"}
+ :dependencies '[ [perun "0.3.0" :scope "test"] ])
 
-    (require '[io.perun :refer :all])
+(require '[io.perun :refer :all])
+```
 
+also add a file `boot.properties` (dont worry about it for now):
 
-    also add a file `boot.properties` (dont worry about it for now):
-
+```sh
 
 #http://boot-clj.com
 #Mon Jan 18 23:19:36 CET 2016
